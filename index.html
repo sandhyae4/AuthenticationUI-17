@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Smart Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div id="loginPage" class="center">
+    <div class="login-box">
+        <h2>Smart Store Login</h2>
+        <input id="username" placeholder="Username">
+        <input id="password" type="password" placeholder="Password">
+        <button onclick="register()">Register</button>
+        <button onclick="login()">Login</button>
+        <p id="msg"></p>
+    </div>
+</div>
+
+<!-- STORE -->
+<div id="storePage" class="hidden">
+
+    <header>
+        <h1>Smart Store</h1>
+        <button onclick="logout()">Logout</button>
+    </header>
+
+    <div class="filters">
+        <button onclick="filterProducts('all')">All</button>
+        <button onclick="filterProducts('electronics')">Electronics</button>
+        <button onclick="filterProducts('laptops')">Laptops</button>
+        <button onclick="filterProducts('groceries')">Groceries</button>
+        <button onclick="filterProducts('books')">Books</button>
+        <button onclick="filterProducts('fashion')">Fashion</button>
+        <button onclick="filterProducts('furniture')">Furniture</button>
+    </div>
+
+    <div class="layout">
+        <div id="products" class="products"></div>
+
+        <div class="cart">
+            <h2>Cart</h2>
+            <div id="cartItems"></div>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
